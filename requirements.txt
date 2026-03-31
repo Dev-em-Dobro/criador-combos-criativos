@@ -1,0 +1,4 @@
+moviepy==1.0.3
+customtkinter==5.2.1
+pillow>=9.0.0
+
